@@ -5,6 +5,7 @@
 If an agent is available on the local machine, simply send the repository directly to the agent.In all likelihood, you won't be able to use the scripts directly; their main purpose is to provide your AI with a strategy for solving the problem. This allows you to quickly generate a ready-to-use script tailored to your specific local setup. Simply select and download the appropriate script for your operating system from the list above, locate the brief description below it, run the provided prompt using your system's command-line tool, and then feed both the script and the command-line output to the AI; it will then generate a new, custom script specifically for you. Please note that you must have `antigravity` installed locally and your proxy software running; refer to the detailed instructions below for specific requirements and the workflow.In the future, if you want to use Antigravity, simply launch it via the script. You can update the target path of the Antigravity shortcut to point to the script file instead, as keeping the icon makes it look better. (this is the only sentence here not written by GPT, haha).
 This project is expected to require long-term maintenance; the `antigravity` has consistently stemmed from OAuth bypassing the proxy, so it only needs to be investigated again if it fails.
 
+非推广，但我觉得非常有参考价值的仓库，统计了市面上主流的订阅的实际token量，且及时更新：https://github.com/FeiZhuLulu/real-api-pricing
 ## 先怎么用 / Quick start
 
 先确保 **Antigravity 已经安装**，并且你的代理软件已经正常打开。**不用开 TUN。**第一次先直接试对应系统的通用脚本；如果能正常打开并联网，以后都从这个脚本启动 Antigravity 即可。如果不行，再看后面的“通用脚本无效时”诊断部分。
